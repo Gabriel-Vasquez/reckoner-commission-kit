@@ -1,0 +1,230 @@
+{
+  "schema": "reckoner.avatar-render-kit.v1",
+  "created": "2026-12-26",
+  "status": "draft_for_owner_review",
+  "character": "V4 Nested Core revision 10 (Owner-accepted DEC-062)",
+  "role": "Real 3D renders of the accepted Reckoner avatar supplied with the commission package; always include the Reckoner in thumbnails. Transparent RGBA cutouts, never AI-redrawn or mutated.",
+  "render": {
+    "source_rig": "tools/blender/reckoner_split_avatar.py",
+    "renderer": "Blender Cycles GPU, transparent film, studio cyc hidden, same lights/camera/materials as accepted rev10 clips",
+    "master_size": [
+      2800,
+      1575
+    ],
+    "samples": 96,
+    "adaptive_threshold": 0.012,
+    "adaptive_min_samples": 48,
+    "cutout": {
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "max_content_px": 1900
+    },
+    "save_script": "renders/avatar-vector-kit/render_reckoner_kit_stills.py (build_scene + apply_pose from tools/blender/reckoner_split_avatar.py)",
+    "post_script": "tools/graphics/build_reckoner_render_kit.py"
+  },
+  "eye_state_palette": {
+    "calm_yellow": "#FFE45C",
+    "curious_green": "#57FF96",
+    "calculating_blue": "#4FC3FF",
+    "judging_red": "#FF5948",
+    "alert_violet": "#C09BFF"
+  },
+  "usage_rules": [
+    "Always include one of these real Reckoner renders as the recurring brand anchor in thumbnails; never AI-redraw, repaint or alter the avatar geometry/materials.",
+    "Pick the state/eye colour matching the episode beat: closed hero (generic/brand), V1 yellow calm (reflection/history), V2 green curious (mystery/scan), V3 blue calculating (mechanism/math), V4 red judging (verdict/consequence), V5 violet alert (warning/scale).",
+    "Keep transparent background; place on the composed background with the system layout (default avatar right ~35-48% width, headline left, mobile legible at 160x90).",
+    "Motion in stills is conveyed by the open state and mechanism pose: orbit pod position, gimbal rings, exposing/parting pearl shells; do not add fake speed lines or duplicate avatars."
+  ],
+  "assets": [
+    {
+      "file": "assets/thumbnails/reckoner-kit/01-reckoner-closed-hero.png",
+      "code": "closed-hero",
+      "state": "v1-calm",
+      "situation": "Closed / at rest (hero anchor)",
+      "eye_color": "yellow",
+      "eye_hex": "#FFE45C",
+      "source_master": "renders/avatar-vector-kit/final/v1_f0001.png",
+      "source_frame": "v1 frame 1",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        420,
+        1974,
+        1628
+      ],
+      "master_bbox": [
+        605,
+        238,
+        2458,
+        1416
+      ],
+      "bytes": 1260524,
+      "sha256": "a4eae39994a6ab7415c2b12d6e89d855e537b3973cf0e29fadb2434b7ec592e9",
+      "usage": "Default closed Reckoner anchor: porthole eye visible, full pearl shell, orbit rail. Strong recognisable hero for thumbnails and motion reference."
+    },
+    {
+      "file": "assets/thumbnails/reckoner-kit/02-reckoner-v1-calm-observing.png",
+      "code": "v1-calm-open",
+      "state": "v1-aperture-lift",
+      "situation": "V1 Calm / observing",
+      "eye_color": "yellow",
+      "eye_hex": "#FFE45C",
+      "source_master": "renders/avatar-vector-kit/final/v1_f0101.png",
+      "source_frame": "v1 frame 101",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        318,
+        1974,
+        1729
+      ],
+      "master_bbox": [
+        576,
+        16,
+        2458,
+        1414
+      ],
+      "bytes": 1498437,
+      "sha256": "ba3b8173e9e387ab7c642fd5d06ae4b4030f1526ff0ddfae5e315a16b57a4575",
+      "usage": "Aperture-lift open state; yellow calm eye; use for reflective/history/observation episodes."
+    },
+    {
+      "file": "assets/thumbnails/reckoner-kit/03-reckoner-v2-curious-scanning.png",
+      "code": "v2-curious-open",
+      "state": "v2-canopy-tilt",
+      "situation": "V2 Curious / scanning",
+      "eye_color": "green",
+      "eye_hex": "#57FF96",
+      "source_master": "renders/avatar-vector-kit/final/v2_f0095.png",
+      "source_frame": "v2 frame 95",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        315,
+        1974,
+        1733
+      ],
+      "master_bbox": [
+        579,
+        26,
+        2445,
+        1419
+      ],
+      "bytes": 1519592,
+      "sha256": "6100ed579d9638fe6275e9b38882de04756c792184f1619c40a60cef4ac128df",
+      "usage": "Canopy-tilt open state; green curious/scanning eye; use for mystery/exploration/curiosity thumbnails."
+    },
+    {
+      "file": "assets/thumbnails/reckoner-kit/04-reckoner-v3-calculating.png",
+      "code": "v3-calculating-open",
+      "state": "v3-twist-reveal",
+      "situation": "V3 Calculating",
+      "eye_color": "blue",
+      "eye_hex": "#4FC3FF",
+      "source_master": "renders/avatar-vector-kit/final/v3_f0093.png",
+      "source_frame": "v3 frame 93",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        276,
+        1974,
+        1771
+      ],
+      "master_bbox": [
+        579,
+        66,
+        2448,
+        1537
+      ],
+      "bytes": 1412642,
+      "sha256": "b63a065c00280859ad77cd59b8a82c3b6e1df2e44a64aa5f9fda896d0592f3e9",
+      "usage": "Twist-reveal open state; blue calculating eye; spin/gyro rings visible; use for mechanism/calculation/system thumbnails."
+    },
+    {
+      "file": "assets/thumbnails/reckoner-kit/05-reckoner-v4-judging-verdict.png",
+      "code": "v4-judging-open",
+      "state": "v4-symmetric-breath",
+      "situation": "V4 Judging / verdict",
+      "eye_color": "red",
+      "eye_hex": "#FF5948",
+      "source_master": "renders/avatar-vector-kit/final/v4_f0099.png",
+      "source_frame": "v4 frame 99",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        275,
+        1974,
+        1773
+      ],
+      "master_bbox": [
+        577,
+        51,
+        2457,
+        1533
+      ],
+      "bytes": 1496185,
+      "sha256": "142c73c83e4d20ce0d06690e579f9e1840890a6bcac06a93bc0a9331baeed22b",
+      "usage": "Symmetric-breath open state; red judging eye; use for verdict/consequence/payoff thumbnails."
+    },
+    {
+      "file": "assets/thumbnails/reckoner-kit/06-reckoner-v5-alert-tracking.png",
+      "code": "v5-alert-open",
+      "state": "v5-side-split",
+      "situation": "V5 Alert / tracking",
+      "eye_color": "violet",
+      "eye_hex": "#C09BFF",
+      "source_master": "renders/avatar-vector-kit/final/v5_f0077.png",
+      "source_frame": "v5 frame 77",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "background": "transparent",
+      "content_box_in_canvas": [
+        74,
+        412,
+        1974,
+        1635
+      ],
+      "master_bbox": [
+        577,
+        234,
+        2448,
+        1438
+      ],
+      "bytes": 1657512,
+      "sha256": "4da894d35f7af857e2c60a9decf51c9e699272d92fa73dac93c9a9a582a7597e",
+      "usage": "Lateral side-split open state; violet alert eye; use for warning/alert/tracking/cosmic-scale thumbnails."
+    }
+  ]
+}
